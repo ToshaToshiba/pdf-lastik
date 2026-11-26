@@ -1,0 +1,73 @@
+Файл	Имя	Лицензия	Для чего	Источник
+Roboto-Regular.ttf	Roboto Regular	OFL	универсальный	https://github.com/google/fonts/tree/main/ofl/roboto
+Roboto-Bold.ttf	Roboto Bold	OFL	универсальный	https://github.com/google/fonts/tree/main/ofl/roboto
+OpenSans-Regular.ttf	Open Sans Regular	OFL	универсальный	https://github.com/google/fonts/tree/main/ofl/opensans
+OpenSans-Bold.ttf	Open Sans Bold	OFL	универсальный	https://github.com/google/fonts/tree/main/ofl/opensans
+Montserrat-Regular.ttf	Montserrat Regular	OFL	заголовки	https://github.com/google/fonts/tree/main/ofl/montserrat
+Montserrat-Bold.ttf	Montserrat Bold	OFL	заголовки	https://github.com/google/fonts/tree/main/ofl/montserrat
+PT_Sans-Web-Regular.ttf	PT Sans Regular	OFL	российский стандарт	https://github.com/google/fonts/tree/main/ofl/ptsans
+PT_Sans-Web-Bold.ttf	PT Sans Bold	OFL	российский стандарт	https://github.com/google/fonts/tree/main/ofl/ptsans
+PT_Sans-Narrow-Web-Regular.ttf	PT Sans Narrow Regular	OFL	узкий	https://github.com/google/fonts/tree/main/ofl/ptsansnarrow
+PT_Sans-Narrow-Web-Bold.ttf	PT Sans Narrow Bold	OFL	узкий	https://github.com/google/fonts/tree/main/ofl/ptsansnarrow
+NotoSans-Regular.ttf	Noto Sans Regular	OFL	универсальный	https://github.com/google/fonts/tree/main/ofl/notosans
+NotoSans-Bold.ttf	Noto Sans Bold	OFL	универсальный	https://github.com/google/fonts/tree/main/ofl/notosans
+FiraSans-Regular.ttf	Fira Sans Regular	OFL	техдоки	https://github.com/google/fonts/tree/main/ofl/firasans
+FiraSans-Bold.ttf	Fira Sans Bold	OFL	техдоки	https://github.com/google/fonts/tree/main/ofl/firasans
+IBMPlexSans-Regular.ttf	IBM Plex Sans Regular	OFL	техдоки	https://github.com/google/fonts/tree/main/ofl/ibmplexsans
+IBMPlexSans-Bold.ttf	IBM Plex Sans Bold	OFL	техдоки	https://github.com/google/fonts/tree/main/ofl/ibmplexsans
+SourceSans3-Regular.ttf	Source Sans 3 Regular	OFL	документы	https://github.com/google/fonts/tree/main/ofl/sourcesans3
+SourceSans3-Bold.ttf	Source Sans 3 Bold	OFL	документы	https://github.com/google/fonts/tree/main/ofl/sourcesans3
+Inter-Regular.ttf	Inter Regular	OFL	интерфейсы	https://github.com/google/fonts/tree/main/ofl/inter
+Inter-Bold.ttf	Inter Bold	OFL	интерфейсы	https://github.com/google/fonts/tree/main/ofl/inter
+Rubik-Regular.ttf	Rubik Regular	OFL	мягкий	https://github.com/google/fonts/tree/main/ofl/rubik
+Rubik-Bold.ttf	Rubik Bold	OFL	мягкий	https://github.com/google/fonts/tree/main/ofl/rubik
+Ubuntu-Regular.ttf	Ubuntu Regular	UFL	Ubuntu	https://github.com/google/fonts/tree/main/ufl/ubuntu
+Ubuntu-Bold.ttf	Ubuntu Bold	UFL	Ubuntu	https://github.com/google/fonts/tree/main/ufl/ubuntu
+Exo2-Regular.ttf	Exo 2 Regular	OFL	техно	https://github.com/google/fonts/tree/main/ofl/exo2
+Exo2-Bold.ttf	Exo 2 Bold	OFL	техно	https://github.com/google/fonts/tree/main/ofl/exo2
+Manrope-Regular.ttf	Manrope Regular	OFL	современный	https://github.com/google/fonts/tree/main/ofl/manrope
+Manrope-Bold.ttf	Manrope Bold	OFL	современный	https://github.com/google/fonts/tree/main/ofl/manrope
+GolosText-Regular.ttf	Golos Text Regular	OFL	Госуслуги	https://github.com/google/fonts/tree/main/ofl/golostext
+GolosText-Bold.ttf	Golos Text Bold	OFL	Госуслуги	https://github.com/google/fonts/tree/main/ofl/golostext
+RobotoCondensed-Regular.ttf	Roboto Condensed Regular	OFL	узкий	https://github.com/google/fonts/tree/main/ofl/robotocondensed
+RobotoCondensed-Bold.ttf	Roboto Condensed Bold	OFL	узкий	https://github.com/google/fonts/tree/main/ofl/robotocondensed
+Oswald-Regular.ttf	Oswald Regular	OFL	плакатный	https://github.com/google/fonts/tree/main/ofl/oswald
+Oswald-Bold.ttf	Oswald Bold	OFL	плакатный	https://github.com/google/fonts/tree/main/ofl/oswald
+Raleway-Regular.ttf	Raleway Regular	OFL	элегантный	https://github.com/google/fonts/tree/main/ofl/raleway
+Raleway-Bold.ttf	Raleway Bold	OFL	элегантный	https://github.com/google/fonts/tree/main/ofl/raleway
+Comfortaa-Regular.ttf	Comfortaa Regular	OFL	округлый	https://github.com/google/fonts/tree/main/ofl/comfortaa
+Comfortaa-Bold.ttf	Comfortaa Bold	OFL	округлый	https://github.com/google/fonts/tree/main/ofl/comfortaa
+Arimo-Regular.ttf	Arimo Regular	OFL	замена Arial 1:1	https://github.com/google/fonts/tree/main/ofl/arimo
+Arimo-Bold.ttf	Arimo Bold	OFL	замена Arial 1:1	https://github.com/google/fonts/tree/main/ofl/arimo
+PT_Serif-Web-Regular.ttf	PT Serif Regular	OFL	официальный	https://github.com/google/fonts/tree/main/ofl/ptserif
+PT_Serif-Web-Bold.ttf	PT Serif Bold	OFL	официальный	https://github.com/google/fonts/tree/main/ofl/ptserif
+NotoSerif-Regular.ttf	Noto Serif Regular	OFL	официальный	https://github.com/google/fonts/tree/main/ofl/notoserif
+NotoSerif-Bold.ttf	Noto Serif Bold	OFL	официальный	https://github.com/google/fonts/tree/main/ofl/notoserif
+Tinos-Regular.ttf	Tinos Regular	OFL	замена Times New Roman 1:1	https://github.com/google/fonts/tree/main/ofl/tinos
+Tinos-Bold.ttf	Tinos Bold	OFL	замена Times New Roman 1:1	https://github.com/google/fonts/tree/main/ofl/tinos
+Lora-Regular.ttf	Lora Regular	OFL	книжный	https://github.com/google/fonts/tree/main/ofl/lora
+Lora-Bold.ttf	Lora Bold	OFL	книжный	https://github.com/google/fonts/tree/main/ofl/lora
+Merriweather-Regular.ttf	Merriweather Regular	OFL	книжный	https://github.com/google/fonts/tree/main/ofl/merriweather
+Merriweather-Bold.ttf	Merriweather Bold	OFL	книжный	https://github.com/google/fonts/tree/main/ofl/merriweather
+PlayfairDisplay-Regular.ttf	Playfair Display Regular	OFL	заголовки	https://github.com/google/fonts/tree/main/ofl/playfairdisplay
+PlayfairDisplay-Bold.ttf	Playfair Display Bold	OFL	заголовки	https://github.com/google/fonts/tree/main/ofl/playfairdisplay
+RobotoSlab-Regular.ttf	Roboto Slab Regular	APACHE	брусковый	https://github.com/google/fonts/tree/main/apache/robotoslab
+RobotoSlab-Bold.ttf	Roboto Slab Bold	APACHE	брусковый	https://github.com/google/fonts/tree/main/apache/robotoslab
+SourceSerif4-Regular.ttf	Source Serif 4 Regular	OFL	документы	https://github.com/google/fonts/tree/main/ofl/sourceserif4
+SourceSerif4-Bold.ttf	Source Serif 4 Bold	OFL	документы	https://github.com/google/fonts/tree/main/ofl/sourceserif4
+IBMPlexSerif-Regular.ttf	IBM Plex Serif Regular	OFL	техдоки	https://github.com/google/fonts/tree/main/ofl/ibmplexserif
+IBMPlexSerif-Bold.ttf	IBM Plex Serif Bold	OFL	техдоки	https://github.com/google/fonts/tree/main/ofl/ibmplexserif
+PTM55FT.ttf	PT Mono Regular	OFL	код/таблицы	https://github.com/google/fonts/tree/main/ofl/ptmono
+RobotoMono-Regular.ttf	Roboto Mono Regular	OFL	код	https://github.com/google/fonts/tree/main/ofl/robotomono
+RobotoMono-Bold.ttf	Roboto Mono Bold	OFL	код	https://github.com/google/fonts/tree/main/ofl/robotomono
+JetBrainsMono-Regular.ttf	JetBrains Mono Regular	OFL	код	https://github.com/google/fonts/tree/main/ofl/jetbrainsmono
+JetBrainsMono-Bold.ttf	JetBrains Mono Bold	OFL	код	https://github.com/google/fonts/tree/main/ofl/jetbrainsmono
+Cousine-Regular.ttf	Cousine Regular	OFL	замена Courier New 1:1	https://github.com/google/fonts/tree/main/ofl/cousine
+Cousine-Bold.ttf	Cousine Bold	OFL	замена Courier New 1:1	https://github.com/google/fonts/tree/main/ofl/cousine
+IBMPlexMono-Regular.ttf	IBM Plex Mono Regular	OFL	код	https://github.com/google/fonts/tree/main/ofl/ibmplexmono
+IBMPlexMono-Bold.ttf	IBM Plex Mono Bold	OFL	код	https://github.com/google/fonts/tree/main/ofl/ibmplexmono
+Caveat-Regular.ttf	Caveat Regular	OFL	рукописный	https://github.com/google/fonts/tree/main/ofl/caveat
+Caveat-Bold.ttf	Caveat Bold	OFL	рукописный	https://github.com/google/fonts/tree/main/ofl/caveat
+MarckScript-Regular.ttf	Marck Script Regular	OFL	рукописный	https://github.com/google/fonts/tree/main/ofl/marckscript
+BadScript-Regular.ttf	Bad Script Regular	OFL	рукописный	https://github.com/google/fonts/tree/main/ofl/badscript
+osifont.ttf	osifont Medium	LGPL3+FE	ГОСТ, замена ISOCPEUR	https://github.com/hikikomori82/osifont

@@ -1,0 +1,7 @@
+# программа
+pymupdf==1.28.2
+tkinterdnd2==0.7.0
+# сборка exe
+pyinstaller==6.22.3
+# только fetch_fonts.py
+fonttools==4.69.1
